@@ -1,16 +1,11 @@
-# React + Vite
+# Minha Todo
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Lista de tarefas em React (Vite) que salva as tarefas no Back4App: carrega ao abrir a página, adiciona e exclui.
 
-Currently, two official plugins are available:
+## Como rodar
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. Instale as dependências: `npm install`
+2. Copie `.env.example` para `.env` e preencha `VITE_APP_ID` e `VITE_REST_KEY` com as chaves do seu app no Back4App
+3. Rode: `npm run dev`
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Site publicado: (link da Vercel entra aqui depois)
